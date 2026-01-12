@@ -1,0 +1,23 @@
+{
+  "name": "codexexp",
+  "displayName": "Codex CLI (Experimental)",
+  "description": "Run Codex CLI from VS Code.",
+  "publisher": "openai",
+  "version": "0.0.0-dev",
+  "license": "Apache-2.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "activationEvents": ["onCommand:codexexp.start"],
+  "contributes": {
+    "commands": [
+      {
+        "command": "codexexp.start",
+        "title": "Codex: Start (Terminal)"
+      }
+    ]
+  }
+}
+
